@@ -14,4 +14,4 @@ export PINCHTAB_CONFIG="$ROOT/crawl-config.json"
 mkdir -p "$ROOT/.instance/state" "$ROOT/.instance/profiles"
 echo "Starting isolated crawl browser on http://localhost:9871"
 echo "Config: $PINCHTAB_CONFIG"
-exec pinchtab bridge --engine chrome
+exec pinchtab bridge --browser chrome

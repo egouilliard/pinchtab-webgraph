@@ -40,7 +40,7 @@ kill_bridge() {                                   # by PORT pid only — never p
   sleep 2
 }
 start_bridge() {                                  # fresh headless bridge, wait for health
-  ( pinchtab bridge --engine chrome >/dev/null 2>&1 & )
+  ( pinchtab bridge --browser chrome >/dev/null 2>&1 & )
   for _ in $(seq 1 25); do sleep 1; pinchtab health >/dev/null 2>&1 && return 0; done
   echo "ERROR: bridge did not become healthy on :$PORT" >&2; return 1
 }

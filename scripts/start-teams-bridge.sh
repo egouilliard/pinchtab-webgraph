@@ -9,4 +9,4 @@ ROOT="$(cd "$DIR/.." && pwd)"
 export PINCHTAB_CONFIG="$ROOT/teams-config.json"
 mkdir -p "$ROOT/.instance-teams/state" "$ROOT/.instance-teams/profiles"
 echo "Starting Teams bridge on http://localhost:9881 (mode from teams-config.json)"
-exec pinchtab bridge --engine chrome
+exec pinchtab bridge --browser chrome

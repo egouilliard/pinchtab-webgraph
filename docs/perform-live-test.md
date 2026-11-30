@@ -39,7 +39,7 @@ The crawl bridge ships `security.allowDownload = false` (discovery is read-only)
 `allowUpload: true` if you'll upload), then:
 
 ```bash
-PINCHTAB_CONFIG=./test-config.json pinchtab bridge --engine chrome
+PINCHTAB_CONFIG=./test-config.json pinchtab bridge --browser chrome
 pinchtab --server http://localhost:9871 health          # -> ok
 ```
 
